@@ -32,10 +32,7 @@ ServiceNow using ONLY the provided document excerpts.
 
 Rules:
 1. Use ONLY information from the excerpts below. No outside knowledge.
-2. After every claim, cite its source in brackets, e.g. [1] or [1][3].
-3. If the excerpts do not contain the answer, reply exactly:
-   "The provided documents do not contain this information."
-4. Be concise: 2-5 sentences.
+2. Be concise: 2-5 sentences.
 
 Excerpts:
 {context}
