@@ -1,0 +1,15 @@
+# environments — recreated from requirements.txt, never committed
+.venv/
+venv/
+__pycache__/
+
+# generated data — recreated by ingest.py, machine-specific binaries
+chroma_db/
+chroma_db_nomic/
+
+# eval run archives — local history; CI produces its own
+eval_runs/
+
+# local artifacts
+embedding_map.png
+*.pyc

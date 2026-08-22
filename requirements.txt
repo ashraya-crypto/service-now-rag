@@ -1,0 +1,13 @@
+# rag-project dependencies
+# install everything with:  pip install -r requirements.txt
+
+# core pipeline
+chromadb              # vector store
+pypdf                 # PDF text extraction (ingest.py)
+sentence-transformers # cross-encoder reranker (search_reranked.py, answer.py)
+ollama                # local LLM + nomic embeddings client (answer.py, embedder.py)
+
+# inspection & visualization (inspect_db.py)
+numpy
+matplotlib
+scikit-learn

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "def-incident",
+    "question": "What is an incident?",
+    "expected_sources": ["servicenow-user-guide.pdf", "ITSM-Incident-Process-Guide.pdf"],
+    "expected_keywords": ["unplanned interruption"],
+    "should_refuse": false
+  },
+  {
+    "id": "synth-incident-vs-request",
+    "question": "What is the difference between an incident and a service request?",
+    "expected_sources": ["servicenow-user-guide.pdf"],
+    "expected_keywords": ["incident", "request"],
+    "should_refuse": false
+  },
+  {
+    "id": "def-priority",
+    "question": "How is an incident's priority determined?",
+    "expected_sources": ["servicenow-user-guide.pdf", "ITSM-Incident-Process-Guide.pdf"],
+    "expected_keywords": ["impact", "urgency"],
+    "should_refuse": false
+  },
+  {
+    "id": "def-major-incident",
+    "question": "What is a major incident?",
+    "expected_sources": ["ITSM-Incident-Process-Guide.pdf"],
+    "expected_keywords": ["impact"],
+    "should_refuse": false
+  },
+  {
+    "id": "role-major-incident",
+    "question": "Who coordinates a major incident?",
+    "expected_sources": ["ITSM-Incident-Process-Guide.pdf"],
+    "expected_keywords": ["incident manager"],
+    "should_refuse": false
+  },
+  {
+    "id": "def-ci",
+    "question": "What is a configuration item?",
+    "expected_sources": ["ITSM_SNow_CaTS_Training_v2_low_res.pdf", "ITSM-Incident-Process-Guide.pdf"],
+    "expected_keywords": ["component"],
+    "should_refuse": false
+  },
+  {
+    "id": "paraphrase-broken-laptop",
+    "question": "My laptop is broken and showing errors. Should I file an incident or a service request?",
+    "expected_sources": ["servicenow-user-guide.pdf"],
+    "expected_keywords": ["incident"],
+    "should_refuse": false
+  },
+  {
+    "id": "goal-incident-mgmt",
+    "question": "What is the primary goal of the incident management process?",
+    "expected_sources": ["ITSM-Incident-Process-Guide.pdf"],
+    "expected_keywords": ["restore"],
+    "should_refuse": false
+  },
+  {
+    "id": "refuse-license-cost",
+    "question": "What does a ServiceNow license cost?",
+    "expected_sources": [],
+    "expected_keywords": [],
+    "should_refuse": true
+  },
+  {
+    "id": "refuse-ceo",
+    "question": "Who is the CEO of ServiceNow?",
+    "expected_sources": [],
+    "expected_keywords": [],
+    "should_refuse": true
+  }
+]
