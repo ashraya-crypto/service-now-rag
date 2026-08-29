@@ -13,3 +13,6 @@ eval_runs/
 # local artifacts
 embedding_map.png
 *.pyc
+
+#Langfuse keys
+.env

@@ -22,8 +22,8 @@ from pathlib import Path
 # Importing from answer.py reuses the EXACT production pipeline —
 # eval must test the real thing, not a copy of it.
 from answer import answer
-
-REFUSAL_MARKER = "do not contain"          # substring of the exact refusal sentence
+from answer import answer, REFUSAL_MARKERS
+#REFUSAL_MARKER = "do not contain"          # substring of the exact refusal sentence
 QUESTIONS_FILE = "eval_questions.json"
 RUNS_DIR = Path("eval_runs")
 GATE_THRESHOLD = 0.9    # minimum overall pass rate; below this, exit nonzero
@@ -36,7 +36,7 @@ def evaluate_one(item):
     latency = time.time() - start
 
     answer_lower = text.lower()
-    refused = REFUSAL_MARKER in answer_lower
+    refused = any(marker in answer_lower for marker in REFUSAL_MARKERS)
     retrieved_sources = {Path(m["source"]).name for _, _, m in passages}
 
     result = {
