@@ -11,3 +11,7 @@ ollama                # local LLM + nomic embeddings client (answer.py, embedder
 numpy
 matplotlib
 scikit-learn
+
+#observablity
+langfuse 
+python-dotenv
