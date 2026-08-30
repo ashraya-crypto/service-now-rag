@@ -4,8 +4,6 @@ A local, fully offline retrieval-augmented generation (RAG) system that answers
 questions about ServiceNow ITSM documentation **with citations to the exact source
 chunk**, and **refuses to answer** when the retrieved evidence doesn't support a
 response. Every architectural decision in this repo was made by measuring a failure,
-not by following a tutorial — the experiment log lives in
-[`rag_project_notes.md`](rag_project_notes.md).
 
 **Stack:** Python · ChromaDB · nomic-embed-text + Llama 3.2 (local, via Ollama) ·
 cross-encoder reranking (sentence-transformers) · golden-set evaluation gated in CI
